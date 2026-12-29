@@ -1,0 +1,45 @@
+{
+  "product": "CXZ-CutFlow",
+  "baseline": "0.19.0",
+  "models": [
+    {"name": "Whisper Large V3 Turbo", "version": "large-v3-turbo", "variant": "CTranslate2, CPU INT8"},
+    {"name": "RNNoise 降噪权重", "file": "sh.rnnn", "version": null, "note": "现有文件没有独立版本号"},
+    {"name": "Silero VAD", "version": null, "included_in": "faster-whisper 1.2.1"},
+    {"name": "GPT-6.2 Sol", "version": "gpt-6.2-sol"},
+    {"name": "GPT-6.1 Terra", "version": "gpt-6.1-terra"},
+    {"name": "GPT-6 Luna", "version": "gpt-6-luna"}
+  ],
+  "environment": {
+    "Windows": "x64",
+    "Adobe Premiere Pro": "23.x",
+    "Adobe CEP": "11",
+    "Python": "3.12 x64",
+    "Codex": null,
+    "网易云音乐桌面版": null,
+    "Sound": null,
+    "中文 Windows OCR": null,
+    "Windows PowerShell": "5.1",
+    ".NET Framework": null,
+    "Microsoft Visual C++ Runtime": null
+  },
+  "python_packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.5",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "2.8.0",
+    "numpy": "2.5.5",
+    "av": "19.1.0",
+    "Pillow": "13.0.0",
+    "lxml": "6.1.1",
+    "pypdfium2": "5.13.0"
+  },
+  "support_files": [
+    {"name": "拼音数据", "file": "pinyin.json", "version": null},
+    {"name": "中文分词词典", "file": "zh_words.tsv.gz", "version": "基于 jieba 0.42.1"},
+    {"name": "AI 参考导出预设", "file": "导出给AI识别.epr", "version": "Media Encoder 23.0"},
+    {"name": "PR 音频参考预设", "file": "Waveform Audio 48kHz 16-bit.epr", "version": "PR 23.x"},
+    {"name": "网易云客户端定位助手", "file": "CloudSong.exe", "version": null},
+    {"name": "Windows UI Automation 配套库", "file": "NativeUI.dll", "version": null}
+  ]
+}
